@@ -1,4 +1,4 @@
-# Prompt Örnekleri
+# GPT 4.1 - Prompt Örnekleri
 
 ## Örnek 1: Müşteri Hizmetleri
 
